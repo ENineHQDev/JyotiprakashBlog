@@ -1,0 +1,2787 @@
+{
+  "adder": {
+    "name": "adder",
+    "slug": "adder",
+    "count": 1
+  },
+  "computer-organization-and-architecture": {
+    "name": "computer organization and architecture",
+    "slug": "computer-organization-and-architecture",
+    "count": 12
+  },
+  "computer-architecture": {
+    "name": "computer architecture",
+    "slug": "computer-architecture",
+    "count": 16
+  },
+  "computer-organization": {
+    "name": "computer organization",
+    "slug": "computer-organization",
+    "count": 10
+  },
+  "arithmetic": {
+    "name": "arithmetic",
+    "slug": "arithmetic",
+    "count": 1
+  },
+  "floating-point-arithmetic": {
+    "name": "floating point arithmetic",
+    "slug": "floating-point-arithmetic",
+    "count": 2
+  },
+  "cache": {
+    "name": "cache",
+    "slug": "cache",
+    "count": 5
+  },
+  "caching": {
+    "name": "caching",
+    "slug": "caching",
+    "count": 1
+  },
+  "random-access-memory": {
+    "name": "random access memory",
+    "slug": "random-access-memory",
+    "count": 1
+  },
+  "read-only-memory": {
+    "name": "read only memory",
+    "slug": "read-only-memory",
+    "count": 1
+  },
+  "spring": {
+    "name": "Spring",
+    "slug": "spring",
+    "count": 1
+  },
+  "springboot": {
+    "name": "Springboot",
+    "slug": "springboot",
+    "count": 1
+  },
+  "java": {
+    "name": "Java",
+    "slug": "java",
+    "count": 23
+  },
+  "framework": {
+    "name": "framework",
+    "slug": "framework",
+    "count": 1
+  },
+  "rest-api": {
+    "name": "REST API",
+    "slug": "rest-api",
+    "count": 1
+  },
+  "c": {
+    "name": "C",
+    "slug": "c",
+    "count": 4
+  },
+  "functions": {
+    "name": "functions",
+    "slug": "functions",
+    "count": 5
+  },
+  "pointers": {
+    "name": "pointers",
+    "slug": "pointers",
+    "count": 6
+  },
+  "pointers-in-c": {
+    "name": "pointers in c",
+    "slug": "pointers-in-c",
+    "count": 6
+  },
+  "struct": {
+    "name": "struct",
+    "slug": "struct",
+    "count": 5
+  },
+  "array": {
+    "name": "array",
+    "slug": "array",
+    "count": 6
+  },
+  "arrays": {
+    "name": "arrays",
+    "slug": "arrays",
+    "count": 7
+  },
+  "controlunit": {
+    "name": "controlunit",
+    "slug": "controlunit",
+    "count": 1
+  },
+  "datapath": {
+    "name": "datapath",
+    "slug": "datapath",
+    "count": 2
+  },
+  "coa": {
+    "name": "COA",
+    "slug": "coa",
+    "count": 3
+  },
+  "isa": {
+    "name": "isa",
+    "slug": "isa",
+    "count": 1
+  },
+  "introduction": {
+    "name": "introduction",
+    "slug": "introduction",
+    "count": 11
+  },
+  "c-programming": {
+    "name": "c programming",
+    "slug": "c-programming",
+    "count": 89
+  },
+  "wsl": {
+    "name": "WSL",
+    "slug": "wsl",
+    "count": 4
+  },
+  "gcc-compiler": {
+    "name": "gcc compiler",
+    "slug": "gcc-compiler",
+    "count": 8
+  },
+  "gcc": {
+    "name": "Gcc",
+    "slug": "gcc",
+    "count": 1
+  },
+  "nano": {
+    "name": "nano",
+    "slug": "nano",
+    "count": 2
+  },
+  "harvard-architectures": {
+    "name": "Harvard architectures",
+    "slug": "harvard-architectures",
+    "count": 1
+  },
+  "von-neumann-architectures": {
+    "name": "Von Neumann architectures",
+    "slug": "von-neumann-architectures",
+    "count": 1
+  },
+  "data-structures": {
+    "name": "data structures",
+    "slug": "data-structures",
+    "count": 22
+  },
+  "data-structure-and-algorithms": {
+    "name": "data structure and algorithms ",
+    "slug": "data-structure-and-algorithms",
+    "count": 20
+  },
+  "dsa": {
+    "name": "DSA",
+    "slug": "dsa",
+    "count": 21
+  },
+  "heap": {
+    "name": "heap",
+    "slug": "heap",
+    "count": 4
+  },
+  "heap-sort": {
+    "name": "Heap sort",
+    "slug": "heap-sort",
+    "count": 1
+  },
+  "interview": {
+    "name": "interview",
+    "slug": "interview",
+    "count": 3
+  },
+  "computer-science": {
+    "name": "Computer Science",
+    "slug": "computer-science",
+    "count": 11
+  },
+  "leetcode": {
+    "name": "leetcode",
+    "slug": "leetcode",
+    "count": 1
+  },
+  "preparation": {
+    "name": "preparation",
+    "slug": "preparation",
+    "count": 1
+  },
+  "state-diagram": {
+    "name": "state diagram",
+    "slug": "state-diagram",
+    "count": 1
+  },
+  "tcp": {
+    "name": "TCP",
+    "slug": "tcp",
+    "count": 2
+  },
+  "computer-networks": {
+    "name": "computer networks",
+    "slug": "computer-networks",
+    "count": 2
+  },
+  "networks": {
+    "name": "networks",
+    "slug": "networks",
+    "count": 2
+  },
+  "internet": {
+    "name": "internet",
+    "slug": "internet",
+    "count": 2
+  },
+  "computer-network": {
+    "name": "computer network",
+    "slug": "computer-network",
+    "count": 1
+  },
+  "udp": {
+    "name": "UDP",
+    "slug": "udp",
+    "count": 2
+  },
+  "checksum": {
+    "name": "checksum",
+    "slug": "checksum",
+    "count": 1
+  },
+  "linked-list": {
+    "name": "linked list",
+    "slug": "linked-list",
+    "count": 5
+  },
+  "circular-linked-list": {
+    "name": "circular-linked-list",
+    "slug": "circular-linked-list",
+    "count": 1
+  },
+  "doublylinkedlist": {
+    "name": "#DoublyLinkedList",
+    "slug": "doublylinkedlist",
+    "count": 1
+  },
+  "laboratory": {
+    "name": "Laboratory",
+    "slug": "laboratory",
+    "count": 1
+  },
+  "networking": {
+    "name": "networking",
+    "slug": "networking",
+    "count": 2
+  },
+  "socket-programming": {
+    "name": "socket programming",
+    "slug": "socket-programming",
+    "count": 1
+  },
+  "chat": {
+    "name": "Chat",
+    "slug": "chat",
+    "count": 1
+  },
+  "file-transfer": {
+    "name": "file-transfer",
+    "slug": "file-transfer",
+    "count": 1
+  },
+  "echo": {
+    "name": "পিএইচপি ভেরিয়েবল Echo এবং প্রিন্ট স্ট্যাটমেন্ট",
+    "slug": "echo",
+    "count": 1
+  },
+  "network": {
+    "name": "network",
+    "slug": "network",
+    "count": 1
+  },
+  "congestion-control-in-tcp": {
+    "name": "Congestion Control in TCP 🚦",
+    "slug": "congestion-control-in-tcp",
+    "count": 1
+  },
+  "flow-control": {
+    "name": "flow-control",
+    "slug": "flow-control",
+    "count": 1
+  },
+  "how-it-works": {
+    "name": "How It Works",
+    "slug": "how-it-works",
+    "count": 1
+  },
+  "encapsulation": {
+    "name": "encapsulation",
+    "slug": "encapsulation",
+    "count": 2
+  },
+  "multiplexing": {
+    "name": "#multiplexing",
+    "slug": "multiplexing",
+    "count": 1
+  },
+  "verilog": {
+    "name": "verilog",
+    "slug": "verilog",
+    "count": 1
+  },
+  "hdl": {
+    "name": "hdl",
+    "slug": "hdl",
+    "count": 1
+  },
+  "hardware": {
+    "name": "hardware",
+    "slug": "hardware",
+    "count": 1
+  },
+  "tutorial": {
+    "name": "Tutorial",
+    "slug": "tutorial",
+    "count": 1
+  },
+  "docker": {
+    "name": "Docker",
+    "slug": "docker",
+    "count": 1
+  },
+  "machine-learning": {
+    "name": "Machine Learning",
+    "slug": "machine-learning",
+    "count": 12
+  },
+  "reproducible": {
+    "name": "reproducible",
+    "slug": "reproducible",
+    "count": 1
+  },
+  "class-imbalance": {
+    "name": "class imbalance",
+    "slug": "class-imbalance",
+    "count": 1
+  },
+  "data-preprocessing": {
+    "name": "Data Preprocessing",
+    "slug": "data-preprocessing",
+    "count": 1
+  },
+  "python": {
+    "name": "Python",
+    "slug": "python",
+    "count": 11
+  },
+  "eda": {
+    "name": "eda",
+    "slug": "eda",
+    "count": 1
+  },
+  "feature-selection": {
+    "name": "feature selection",
+    "slug": "feature-selection",
+    "count": 1
+  },
+  "feature-engineering": {
+    "name": "feature engineering",
+    "slug": "feature-engineering",
+    "count": 1
+  },
+  "swing": {
+    "name": "Swing",
+    "slug": "swing",
+    "count": 1
+  },
+  "eventlisteners": {
+    "name": "eventlisteners",
+    "slug": "eventlisteners",
+    "count": 1
+  },
+  "events": {
+    "name": "events",
+    "slug": "events",
+    "count": 1
+  },
+  "gui": {
+    "name": "GUI",
+    "slug": "gui",
+    "count": 1
+  },
+  "jdbc": {
+    "name": "JDBC",
+    "slug": "jdbc",
+    "count": 1
+  },
+  "h2": {
+    "name": "h2",
+    "slug": "h2",
+    "count": 1
+  },
+  "sql": {
+    "name": "SQL",
+    "slug": "sql",
+    "count": 1
+  },
+  "driver": {
+    "name": "Driver",
+    "slug": "driver",
+    "count": 1
+  },
+  "java-io": {
+    "name": "java i/o",
+    "slug": "java-io",
+    "count": 1
+  },
+  "class-hierarchy": {
+    "name": "class hierarchy",
+    "slug": "class-hierarchy",
+    "count": 1
+  },
+  "input-output": {
+    "name": "input output",
+    "slug": "input-output",
+    "count": 2
+  },
+  "bytes": {
+    "name": "bytes",
+    "slug": "bytes",
+    "count": 1
+  },
+  "characters": {
+    "name": "characters",
+    "slug": "characters",
+    "count": 1
+  },
+  "decorator-design-pattern": {
+    "name": "decorator design pattern",
+    "slug": "decorator-design-pattern",
+    "count": 1
+  },
+  "gotchas": {
+    "name": "gotchas",
+    "slug": "gotchas",
+    "count": 1
+  },
+  "specifics": {
+    "name": "specifics",
+    "slug": "specifics",
+    "count": 1
+  },
+  "tricks": {
+    "name": "tricks",
+    "slug": "tricks",
+    "count": 1
+  },
+  "exam-preparation": {
+    "name": "Exam Preparation",
+    "slug": "exam-preparation",
+    "count": 1
+  },
+  "birnn": {
+    "name": "birnn",
+    "slug": "birnn",
+    "count": 1
+  },
+  "rnn": {
+    "name": "RNN",
+    "slug": "rnn",
+    "count": 1
+  },
+  "pytorch": {
+    "name": "pytorch",
+    "slug": "pytorch",
+    "count": 3
+  },
+  "rnns-recurrent-neural-networks": {
+    "name": "RNNS (Recurrent Neural Networks)",
+    "slug": "rnns-recurrent-neural-networks",
+    "count": 1
+  },
+  "lstm": {
+    "name": "LSTM",
+    "slug": "lstm",
+    "count": 1
+  },
+  "gru": {
+    "name": "gru",
+    "slug": "gru",
+    "count": 1
+  },
+  "time-series": {
+    "name": "time series",
+    "slug": "time-series",
+    "count": 1
+  },
+  "cnn": {
+    "name": "CNN",
+    "slug": "cnn",
+    "count": 1
+  },
+  "neural-networks": {
+    "name": "neural networks",
+    "slug": "neural-networks",
+    "count": 2
+  },
+  "convolutional-networks": {
+    "name": "convolutional networks",
+    "slug": "convolutional-networks",
+    "count": 1
+  },
+  "image-classification": {
+    "name": "image classification",
+    "slug": "image-classification",
+    "count": 1
+  },
+  "feedforward-neural-network": {
+    "name": "Feedforward neural network",
+    "slug": "feedforward-neural-network",
+    "count": 1
+  },
+  "backpropagation-neural-netowrk": {
+    "name": "backpropagation neural netowrk",
+    "slug": "backpropagation-neural-netowrk",
+    "count": 1
+  },
+  "multithreading": {
+    "name": "multithreading",
+    "slug": "multithreading",
+    "count": 4
+  },
+  "locks": {
+    "name": "locks",
+    "slug": "locks",
+    "count": 3
+  },
+  "race-condition": {
+    "name": "race-condition",
+    "slug": "race-condition",
+    "count": 1
+  },
+  "producer-consumer": {
+    "name": "producer consumer",
+    "slug": "producer-consumer",
+    "count": 2
+  },
+  "numpy": {
+    "name": "numpy",
+    "slug": "numpy",
+    "count": 1
+  },
+  "pandas": {
+    "name": "pandas",
+    "slug": "pandas",
+    "count": 1
+  },
+  "series": {
+    "name": "Series",
+    "slug": "series",
+    "count": 1
+  },
+  "performance": {
+    "name": "performance",
+    "slug": "performance",
+    "count": 6
+  },
+  "naive-bayes": {
+    "name": "naive bayes",
+    "slug": "naive-bayes",
+    "count": 1
+  },
+  "spam-detection": {
+    "name": "spam detection",
+    "slug": "spam-detection",
+    "count": 1
+  },
+  "kernel-trick": {
+    "name": "kernel trick",
+    "slug": "kernel-trick",
+    "count": 1
+  },
+  "svm": {
+    "name": "SVM",
+    "slug": "svm",
+    "count": 1
+  },
+  "unsupervised-learning": {
+    "name": "Unsupervised learning",
+    "slug": "unsupervised-learning",
+    "count": 1
+  },
+  "kmeans": {
+    "name": "KMeans",
+    "slug": "kmeans",
+    "count": 1
+  },
+  "dbscan": {
+    "name": "DBSCAN",
+    "slug": "dbscan",
+    "count": 1
+  },
+  "pca": {
+    "name": "Pca",
+    "slug": "pca",
+    "count": 1
+  },
+  "information-gain": {
+    "name": "information gain",
+    "slug": "information-gain",
+    "count": 1
+  },
+  "ml": {
+    "name": "ML",
+    "slug": "ml",
+    "count": 1
+  },
+  "decision-tree": {
+    "name": "Decision Tree",
+    "slug": "decision-tree",
+    "count": 1
+  },
+  "random-forest": {
+    "name": "Random Forest",
+    "slug": "random-forest",
+    "count": 1
+  },
+  "gini-impurity": {
+    "name": "Gini impurity",
+    "slug": "gini-impurity",
+    "count": 1
+  },
+  "entropy": {
+    "name": "Entropy",
+    "slug": "entropy",
+    "count": 1
+  },
+  "strings": {
+    "name": "Strings",
+    "slug": "strings",
+    "count": 3
+  },
+  "stringbuilder": {
+    "name": "stringbuilder",
+    "slug": "stringbuilder",
+    "count": 1
+  },
+  "regex": {
+    "name": "Regex",
+    "slug": "regex",
+    "count": 1
+  },
+  "exceptions": {
+    "name": "exceptions",
+    "slug": "exceptions",
+    "count": 1
+  },
+  "exception-handling": {
+    "name": "Exception Handling",
+    "slug": "exception-handling",
+    "count": 1
+  },
+  "trycatch": {
+    "name": "trycatch",
+    "slug": "trycatch",
+    "count": 1
+  },
+  "try-catch-finally": {
+    "name": "try-catch-finally",
+    "slug": "try-catch-finally",
+    "count": 1
+  },
+  "throw": {
+    "name": "throw",
+    "slug": "throw",
+    "count": 1
+  },
+  "throws": {
+    "name": "throws",
+    "slug": "throws",
+    "count": 1
+  },
+  "packages-in-java": {
+    "name": "packages in java",
+    "slug": "packages-in-java",
+    "count": 1
+  },
+  "nested-class": {
+    "name": "Nested class",
+    "slug": "nested-class",
+    "count": 1
+  },
+  "access-control": {
+    "name": "access control",
+    "slug": "access-control",
+    "count": 1
+  },
+  "interfaces": {
+    "name": "Interfaces",
+    "slug": "interfaces",
+    "count": 1
+  },
+  "abstract-class": {
+    "name": "abstract class",
+    "slug": "abstract-class",
+    "count": 1
+  },
+  "inheritance": {
+    "name": "inheritance",
+    "slug": "inheritance",
+    "count": 3
+  },
+  "oop": {
+    "name": "oop",
+    "slug": "oop",
+    "count": 4
+  },
+  "linear-regression": {
+    "name": "Linear Regression",
+    "slug": "linear-regression",
+    "count": 2
+  },
+  "logistic-regression": {
+    "name": "logistic regression",
+    "slug": "logistic-regression",
+    "count": 1
+  },
+  "machine-learning-models": {
+    "name": "machine learning models",
+    "slug": "machine-learning-models",
+    "count": 1
+  },
+  "classes": {
+    "name": "classes",
+    "slug": "classes",
+    "count": 1
+  },
+  "objects": {
+    "name": "Objects",
+    "slug": "objects",
+    "count": 1
+  },
+  "classes-and-objects": {
+    "name": "Classes and Objects",
+    "slug": "classes-and-objects",
+    "count": 1
+  },
+  "programming-blogs": {
+    "name": "Programming Blogs",
+    "slug": "programming-blogs",
+    "count": 1
+  },
+  "basics": {
+    "name": "basics",
+    "slug": "basics",
+    "count": 1
+  },
+  "basics-of-java": {
+    "name": "basics of java",
+    "slug": "basics-of-java",
+    "count": 1
+  },
+  "programming-ciovqvfcb008mb253jrczo9ye": {
+    "name": "programming",
+    "slug": "programming-ciovqvfcb008mb253jrczo9ye",
+    "count": 1
+  },
+  "machine-l": {
+    "name": "machine l",
+    "slug": "machine-l",
+    "count": 1
+  },
+  "anaconda": {
+    "name": "anaconda",
+    "slug": "anaconda",
+    "count": 2
+  },
+  "getting-started": {
+    "name": "getting started",
+    "slug": "getting-started",
+    "count": 3
+  },
+  "python3": {
+    "name": "Python 3",
+    "slug": "python3",
+    "count": 2
+  },
+  "python-beginner": {
+    "name": "python beginner",
+    "slug": "python-beginner",
+    "count": 1
+  },
+  "windows": {
+    "name": "Windows",
+    "slug": "windows",
+    "count": 2
+  },
+  "powershell": {
+    "name": "Powershell",
+    "slug": "powershell",
+    "count": 1
+  },
+  "conda": {
+    "name": "Conda ",
+    "slug": "conda",
+    "count": 1
+  },
+  "javac": {
+    "name": "javac",
+    "slug": "javac",
+    "count": 1
+  },
+  "oops": {
+    "name": "OOPS",
+    "slug": "oops",
+    "count": 2
+  },
+  "package": {
+    "name": "package",
+    "slug": "package",
+    "count": 1
+  },
+  "main": {
+    "name": "main",
+    "slug": "main",
+    "count": 1
+  },
+  "wora": {
+    "name": "WORA",
+    "slug": "wora",
+    "count": 1
+  },
+  "first": {
+    "name": "First",
+    "slug": "first",
+    "count": 1
+  },
+  "polymorphism": {
+    "name": "polymorphism",
+    "slug": "polymorphism",
+    "count": 1
+  },
+  "collection-framework": {
+    "name": "Collection Framework",
+    "slug": "collection-framework",
+    "count": 1
+  },
+  "java-collections-framework": {
+    "name": "Java Collections Framework",
+    "slug": "java-collections-framework",
+    "count": 1
+  },
+  "java-collections": {
+    "name": "java collections",
+    "slug": "java-collections",
+    "count": 1
+  },
+  "list": {
+    "name": "list",
+    "slug": "list",
+    "count": 1
+  },
+  "lists": {
+    "name": "Lists",
+    "slug": "lists",
+    "count": 2
+  },
+  "map": {
+    "name": "map",
+    "slug": "map",
+    "count": 1
+  },
+  "maps": {
+    "name": "maps",
+    "slug": "maps",
+    "count": 1
+  },
+  "set": {
+    "name": "set",
+    "slug": "set",
+    "count": 1
+  },
+  "sets": {
+    "name": "Sets",
+    "slug": "sets",
+    "count": 2
+  },
+  "hashmap": {
+    "name": "hashmap",
+    "slug": "hashmap",
+    "count": 2
+  },
+  "arraylist": {
+    "name": "ArrayList",
+    "slug": "arraylist",
+    "count": 1
+  },
+  "streams": {
+    "name": "Streams",
+    "slug": "streams",
+    "count": 2
+  },
+  "java-streams": {
+    "name": "Java Streams",
+    "slug": "java-streams",
+    "count": 1
+  },
+  "java-stream": {
+    "name": "java stream",
+    "slug": "java-stream",
+    "count": 1
+  },
+  "generics": {
+    "name": "generics",
+    "slug": "generics",
+    "count": 2
+  },
+  "wildcards": {
+    "name": "wildcards",
+    "slug": "wildcards",
+    "count": 1
+  },
+  "java-nio": {
+    "name": "java nio",
+    "slug": "java-nio",
+    "count": 1
+  },
+  "memory-mapped-files": {
+    "name": "memory mapped files",
+    "slug": "memory-mapped-files",
+    "count": 1
+  },
+  "nio": {
+    "name": "nio",
+    "slug": "nio",
+    "count": 1
+  },
+  "io": {
+    "name": "io",
+    "slug": "io",
+    "count": 1
+  },
+  "non-blocking": {
+    "name": "Non-Blocking",
+    "slug": "non-blocking",
+    "count": 2
+  },
+  "sockets": {
+    "name": "Sockets",
+    "slug": "sockets",
+    "count": 1
+  },
+  "buffers": {
+    "name": "Buffers",
+    "slug": "buffers",
+    "count": 1
+  },
+  "channels": {
+    "name": "Channels",
+    "slug": "channels",
+    "count": 1
+  },
+  "inputoutput-io": {
+    "name": "#Input/Output (I/O)",
+    "slug": "inputoutput-io",
+    "count": 1
+  },
+  "inputoutput": {
+    "name": "input/output",
+    "slug": "inputoutput",
+    "count": 1
+  },
+  "reactive-programming": {
+    "name": "Reactive Programming",
+    "slug": "reactive-programming",
+    "count": 1
+  },
+  "rxjava": {
+    "name": "rxjava",
+    "slug": "rxjava",
+    "count": 1
+  },
+  "declarative-pipeline": {
+    "name": "#declarative-pipeline",
+    "slug": "declarative-pipeline",
+    "count": 2
+  },
+  "declarative-programming": {
+    "name": "Declarative Programming",
+    "slug": "declarative-programming",
+    "count": 2
+  },
+  "declarative-vs-imperative-programming": {
+    "name": "Declarative vs. Imperative Programming",
+    "slug": "declarative-vs-imperative-programming",
+    "count": 1
+  },
+  "backpressure": {
+    "name": "backpressure",
+    "slug": "backpressure",
+    "count": 1
+  },
+  "no-loop": {
+    "name": "no loop",
+    "slug": "no-loop",
+    "count": 1
+  },
+  "java8-stream-api": {
+    "name": "java8-stream-api",
+    "slug": "java8-stream-api",
+    "count": 2
+  },
+  "stream-api": {
+    "name": "stream Api",
+    "slug": "stream-api",
+    "count": 1
+  },
+  "functional-programming": {
+    "name": "Functional Programming",
+    "slug": "functional-programming",
+    "count": 2
+  },
+  "virtualthreads": {
+    "name": "virtualthreads",
+    "slug": "virtualthreads",
+    "count": 1
+  },
+  "project-loom": {
+    "name": "#project-loom ",
+    "slug": "project-loom",
+    "count": 1
+  },
+  "synchronization": {
+    "name": "synchronization",
+    "slug": "synchronization",
+    "count": 12
+  },
+  "concurrency": {
+    "name": "concurrency",
+    "slug": "concurrency",
+    "count": 1
+  },
+  "parallelism": {
+    "name": "parallelism",
+    "slug": "parallelism",
+    "count": 3
+  },
+  "java-multithreading": {
+    "name": "Java-Multithreading",
+    "slug": "java-multithreading",
+    "count": 1
+  },
+  "matrix-multiplication-in-java": {
+    "name": "Matrix Multiplication In Java",
+    "slug": "matrix-multiplication-in-java",
+    "count": 1
+  },
+  "barriers": {
+    "name": "barriers",
+    "slug": "barriers",
+    "count": 1
+  },
+  "reentrantlock": {
+    "name": "ReentrantLock",
+    "slug": "reentrantlock",
+    "count": 1
+  },
+  "method-reference": {
+    "name": "method reference",
+    "slug": "method-reference",
+    "count": 1
+  },
+  "java8": {
+    "name": "java8",
+    "slug": "java8",
+    "count": 1
+  },
+  "lambda": {
+    "name": "lambda",
+    "slug": "lambda",
+    "count": 1
+  },
+  "lambda-expression": {
+    "name": "Lambda Expression",
+    "slug": "lambda-expression",
+    "count": 1
+  },
+  "functional-interface": {
+    "name": "functional interface",
+    "slug": "functional-interface",
+    "count": 1
+  },
+  "clean-code": {
+    "name": "clean code",
+    "slug": "clean-code",
+    "count": 1
+  },
+  "maintainable-code": {
+    "name": "maintainable code",
+    "slug": "maintainable-code",
+    "count": 1
+  },
+  "dependency-injection": {
+    "name": "dependency injection",
+    "slug": "dependency-injection",
+    "count": 1
+  },
+  "dependency-isolation": {
+    "name": "Dependency Isolation",
+    "slug": "dependency-isolation",
+    "count": 1
+  },
+  "classloader": {
+    "name": "classloader",
+    "slug": "classloader",
+    "count": 1
+  },
+  "plugins": {
+    "name": "plugins",
+    "slug": "plugins",
+    "count": 1
+  },
+  "modularity": {
+    "name": "modularity",
+    "slug": "modularity",
+    "count": 1
+  },
+  "annotations": {
+    "name": "annotations",
+    "slug": "annotations",
+    "count": 1
+  },
+  "annotation": {
+    "name": "annotation",
+    "slug": "annotation",
+    "count": 1
+  },
+  "swp": {
+    "name": "swp",
+    "slug": "swp",
+    "count": 1
+  },
+  "ltcg": {
+    "name": "ltcg",
+    "slug": "ltcg",
+    "count": 1
+  },
+  "stcg": {
+    "name": "stcg",
+    "slug": "stcg",
+    "count": 1
+  },
+  "sip": {
+    "name": "SIP",
+    "slug": "sip",
+    "count": 1
+  },
+  "investment": {
+    "name": "Investment",
+    "slug": "investment",
+    "count": 1
+  },
+  "investing": {
+    "name": "Investing",
+    "slug": "investing",
+    "count": 1
+  },
+  "taxes": {
+    "name": "taxes",
+    "slug": "taxes",
+    "count": 1
+  },
+  "retirement": {
+    "name": "Retirement",
+    "slug": "retirement",
+    "count": 1
+  },
+  "retire-early": {
+    "name": "Retire Early",
+    "slug": "retire-early",
+    "count": 1
+  },
+  "mutual-funds": {
+    "name": "Mutual Funds",
+    "slug": "mutual-funds",
+    "count": 1
+  },
+  "vector-processing": {
+    "name": "vector processing",
+    "slug": "vector-processing",
+    "count": 1
+  },
+  "vmips": {
+    "name": "VMIPS",
+    "slug": "vmips",
+    "count": 1
+  },
+  "gpu": {
+    "name": "GPU",
+    "slug": "gpu",
+    "count": 1
+  },
+  "nvidia": {
+    "name": "NVIDIA",
+    "slug": "nvidia",
+    "count": 1
+  },
+  "cuda": {
+    "name": "cuda",
+    "slug": "cuda",
+    "count": 1
+  },
+  "page-table": {
+    "name": "page table",
+    "slug": "page-table",
+    "count": 1
+  },
+  "page-table-entry": {
+    "name": "page table entry",
+    "slug": "page-table-entry",
+    "count": 1
+  },
+  "virtual-machine": {
+    "name": "virtual machine",
+    "slug": "virtual-machine",
+    "count": 1
+  },
+  "virtual-memory": {
+    "name": "virtual memory",
+    "slug": "virtual-memory",
+    "count": 2
+  },
+  "protection": {
+    "name": "Protection",
+    "slug": "protection",
+    "count": 1
+  },
+  "weak-consistency": {
+    "name": "weak consistency",
+    "slug": "weak-consistency",
+    "count": 1
+  },
+  "sequential-consistency": {
+    "name": "sequential consistency",
+    "slug": "sequential-consistency",
+    "count": 1
+  },
+  "memory-barrier": {
+    "name": "memory barrier",
+    "slug": "memory-barrier",
+    "count": 1
+  },
+  "cache-coherence": {
+    "name": "cache coherence",
+    "slug": "cache-coherence",
+    "count": 2
+  },
+  "cache-coherence-protocols": {
+    "name": "Cache Coherence Protocols",
+    "slug": "cache-coherence-protocols",
+    "count": 1
+  },
+  "memory": {
+    "name": "memory",
+    "slug": "memory",
+    "count": 3
+  },
+  "consistency": {
+    "name": "consistency",
+    "slug": "consistency",
+    "count": 1
+  },
+  "locking": {
+    "name": "locking",
+    "slug": "locking",
+    "count": 1
+  },
+  "atomic": {
+    "name": "atomic",
+    "slug": "atomic",
+    "count": 1
+  },
+  "atomicity": {
+    "name": "atomicity",
+    "slug": "atomicity",
+    "count": 1
+  },
+  "tlp": {
+    "name": "tlp",
+    "slug": "tlp",
+    "count": 1
+  },
+  "snooping": {
+    "name": "snooping",
+    "slug": "snooping",
+    "count": 1
+  },
+  "architecture": {
+    "name": "architecture",
+    "slug": "architecture",
+    "count": 1
+  },
+  "performance-optimization": {
+    "name": "Performance Optimization",
+    "slug": "performance-optimization",
+    "count": 1
+  },
+  "collisions": {
+    "name": "collisions",
+    "slug": "collisions",
+    "count": 1
+  },
+  "hashing": {
+    "name": "Hashing",
+    "slug": "hashing",
+    "count": 2
+  },
+  "hashing-functions": {
+    "name": "hashing functions",
+    "slug": "hashing-functions",
+    "count": 1
+  },
+  "ds": {
+    "name": "DS",
+    "slug": "ds",
+    "count": 3
+  },
+  "searchin": {
+    "name": "searchin",
+    "slug": "searchin",
+    "count": 1
+  },
+  "searching-algorithms": {
+    "name": "Searching Algorithms",
+    "slug": "searching-algorithms",
+    "count": 4
+  },
+  "linearsearch": {
+    "name": "linearsearch",
+    "slug": "linearsearch",
+    "count": 2
+  },
+  "binary-search-algorithm": {
+    "name": "Binary Search Algorithm",
+    "slug": "binary-search-algorithm",
+    "count": 2
+  },
+  "binary-search": {
+    "name": "binary search",
+    "slug": "binary-search",
+    "count": 1
+  },
+  "sorting": {
+    "name": "sorting",
+    "slug": "sorting",
+    "count": 1
+  },
+  "sorting-algorithms": {
+    "name": "sorting algorithms",
+    "slug": "sorting-algorithms",
+    "count": 6
+  },
+  "sortingtechniques": {
+    "name": "#SortingTechniques",
+    "slug": "sortingtechniques",
+    "count": 1
+  },
+  "bubble-sort": {
+    "name": "bubble sort",
+    "slug": "bubble-sort",
+    "count": 2
+  },
+  "selection-sort": {
+    "name": "selection sort",
+    "slug": "selection-sort",
+    "count": 2
+  },
+  "insertion-sort": {
+    "name": "insertion sort",
+    "slug": "insertion-sort",
+    "count": 2
+  },
+  "merge-sort": {
+    "name": "merge sort",
+    "slug": "merge-sort",
+    "count": 2
+  },
+  "quick-sort": {
+    "name": "Quick Sort",
+    "slug": "quick-sort",
+    "count": 2
+  },
+  "radix-sort": {
+    "name": "Radix Sort",
+    "slug": "radix-sort",
+    "count": 1
+  },
+  "nlogncomplexity": {
+    "name": "#NlogNComplexity ",
+    "slug": "nlogncomplexity",
+    "count": 1
+  },
+  "graphs": {
+    "name": "graphs",
+    "slug": "graphs",
+    "count": 1
+  },
+  "algorithms": {
+    "name": "algorithms",
+    "slug": "algorithms",
+    "count": 12
+  },
+  "dfs": {
+    "name": "DFS",
+    "slug": "dfs",
+    "count": 1
+  },
+  "bfs": {
+    "name": "BFS",
+    "slug": "bfs",
+    "count": 1
+  },
+  "topological-sort": {
+    "name": "Topological Sort",
+    "slug": "topological-sort",
+    "count": 1
+  },
+  "trees": {
+    "name": "Trees",
+    "slug": "trees",
+    "count": 1
+  },
+  "binarytrees": {
+    "name": "BinaryTrees",
+    "slug": "binarytrees",
+    "count": 1
+  },
+  "avl-trees": {
+    "name": "avl-trees",
+    "slug": "avl-trees",
+    "count": 1
+  },
+  "avl": {
+    "name": "AVL",
+    "slug": "avl",
+    "count": 1
+  },
+  "bst": {
+    "name": "bst",
+    "slug": "bst",
+    "count": 1
+  },
+  "binary-search-tree": {
+    "name": "binary search tree",
+    "slug": "binary-search-tree",
+    "count": 1
+  },
+  "expressions": {
+    "name": "expressions",
+    "slug": "expressions",
+    "count": 1
+  },
+  "context-free-grammar": {
+    "name": "context-free grammar",
+    "slug": "context-free-grammar",
+    "count": 1
+  },
+  "antlr": {
+    "name": "antlr",
+    "slug": "antlr",
+    "count": 1
+  },
+  "parser-generator": {
+    "name": "parser generator",
+    "slug": "parser-generator",
+    "count": 1
+  },
+  "lalr": {
+    "name": "LALR",
+    "slug": "lalr",
+    "count": 1
+  },
+  "ll-parser": {
+    "name": "LL parser",
+    "slug": "ll-parser",
+    "count": 1
+  },
+  "lr-parser": {
+    "name": "lr parser",
+    "slug": "lr-parser",
+    "count": 1
+  },
+  "parser": {
+    "name": "parser",
+    "slug": "parser",
+    "count": 1
+  },
+  "compilerdesign": {
+    "name": "#CompilerDesign",
+    "slug": "compilerdesign",
+    "count": 1
+  },
+  "compiler": {
+    "name": "compiler",
+    "slug": "compiler",
+    "count": 1
+  },
+  "speculative": {
+    "name": "speculative",
+    "slug": "speculative",
+    "count": 1
+  },
+  "flynn": {
+    "name": "flynn",
+    "slug": "flynn",
+    "count": 1
+  },
+  "pipeline": {
+    "name": "Pipeline",
+    "slug": "pipeline",
+    "count": 3
+  },
+  "superscalar": {
+    "name": "superscalar",
+    "slug": "superscalar",
+    "count": 2
+  },
+  "mips32": {
+    "name": "MIPS32",
+    "slug": "mips32",
+    "count": 4
+  },
+  "queue": {
+    "name": "queue",
+    "slug": "queue",
+    "count": 2
+  },
+  "queues": {
+    "name": "Queues",
+    "slug": "queues",
+    "count": 2
+  },
+  "stacks": {
+    "name": "Stacks",
+    "slug": "stacks",
+    "count": 1
+  },
+  "scoreboardingg": {
+    "name": "scoreboardingg",
+    "slug": "scoreboardingg",
+    "count": 1
+  },
+  "tomasulo-algorithm": {
+    "name": "tomasulo-algorithm",
+    "slug": "tomasulo-algorithm",
+    "count": 1
+  },
+  "scoreboarding": {
+    "name": "scoreboarding",
+    "slug": "scoreboarding",
+    "count": 1
+  },
+  "tomasulo": {
+    "name": "tomasulo",
+    "slug": "tomasulo",
+    "count": 1
+  },
+  "pipelining": {
+    "name": "pipelining",
+    "slug": "pipelining",
+    "count": 1
+  },
+  "superpipelining": {
+    "name": "superpipelining",
+    "slug": "superpipelining",
+    "count": 1
+  },
+  "vliw": {
+    "name": "vliw",
+    "slug": "vliw",
+    "count": 1
+  },
+  "mips": {
+    "name": "mips",
+    "slug": "mips",
+    "count": 2
+  },
+  "linked-list-singly-linked-list": {
+    "name": "linked list, singly linked list",
+    "slug": "linked-list-singly-linked-list",
+    "count": 1
+  },
+  "adt": {
+    "name": "adt",
+    "slug": "adt",
+    "count": 1
+  },
+  "assembly-language": {
+    "name": "assembly language",
+    "slug": "assembly-language",
+    "count": 1
+  },
+  "big-o-notation": {
+    "name": "#big o notation",
+    "slug": "big-o-notation",
+    "count": 1
+  },
+  "amdahl": {
+    "name": "amdahl",
+    "slug": "amdahl",
+    "count": 1
+  },
+  "problem-solving": {
+    "name": "Problem Solving",
+    "slug": "problem-solving",
+    "count": 2
+  },
+  "coding-problem": {
+    "name": "coding problem",
+    "slug": "coding-problem",
+    "count": 2
+  },
+  "dynamic-memory-allocation": {
+    "name": "dynamic memory allocation",
+    "slug": "dynamic-memory-allocation",
+    "count": 6
+  },
+  "double-pointer": {
+    "name": "double pointer",
+    "slug": "double-pointer",
+    "count": 1
+  },
+  "recursion": {
+    "name": "Recursion",
+    "slug": "recursion",
+    "count": 4
+  },
+  "problems": {
+    "name": "Problems",
+    "slug": "problems",
+    "count": 1
+  },
+  "practice": {
+    "name": "practice",
+    "slug": "practice",
+    "count": 2
+  },
+  "coding": {
+    "name": "coding",
+    "slug": "coding",
+    "count": 1
+  },
+  "coding-practice": {
+    "name": "coding practice",
+    "slug": "coding-practice",
+    "count": 1
+  },
+  "coding-interviews": {
+    "name": "coding interviews",
+    "slug": "coding-interviews",
+    "count": 1
+  },
+  "motivation": {
+    "name": "motivation",
+    "slug": "motivation",
+    "count": 1
+  },
+  "why": {
+    "name": "Why",
+    "slug": "why",
+    "count": 2
+  },
+  "what": {
+    "name": "what",
+    "slug": "what",
+    "count": 1
+  },
+  "operating-system": {
+    "name": "operating system",
+    "slug": "operating-system",
+    "count": 27
+  },
+  "pthreads": {
+    "name": "pthreads",
+    "slug": "pthreads",
+    "count": 1
+  },
+  "threads": {
+    "name": "Threads",
+    "slug": "threads",
+    "count": 2
+  },
+  "process-scheduling": {
+    "name": "process scheduling",
+    "slug": "process-scheduling",
+    "count": 4
+  },
+  "iot": {
+    "name": "iot",
+    "slug": "iot",
+    "count": 1
+  },
+  "bash": {
+    "name": "Bash",
+    "slug": "bash",
+    "count": 1
+  },
+  "shell": {
+    "name": "shell",
+    "slug": "shell",
+    "count": 1
+  },
+  "shell-scripting": {
+    "name": "shell scripting",
+    "slug": "shell-scripting",
+    "count": 1
+  },
+  "shell-script": {
+    "name": "shell script",
+    "slug": "shell-script",
+    "count": 1
+  },
+  "command-line": {
+    "name": "command line",
+    "slug": "command-line",
+    "count": 1
+  },
+  "gnu": {
+    "name": "gnu",
+    "slug": "gnu",
+    "count": 4
+  },
+  "linux": {
+    "name": "Linux",
+    "slug": "linux",
+    "count": 3
+  },
+  "numerical-examples": {
+    "name": "numerical examples",
+    "slug": "numerical-examples",
+    "count": 1
+  },
+  "srtn": {
+    "name": "srtn",
+    "slug": "srtn",
+    "count": 1
+  },
+  "round-robin": {
+    "name": "round-robin",
+    "slug": "round-robin",
+    "count": 2
+  },
+  "preemptive": {
+    "name": "preemptive",
+    "slug": "preemptive",
+    "count": 1
+  },
+  "non-preemptive": {
+    "name": "non preemptive",
+    "slug": "non-preemptive",
+    "count": 1
+  },
+  "fcfs": {
+    "name": "fcfs",
+    "slug": "fcfs",
+    "count": 2
+  },
+  "priority": {
+    "name": "priority",
+    "slug": "priority",
+    "count": 2
+  },
+  "sjf": {
+    "name": "sjf",
+    "slug": "sjf",
+    "count": 2
+  },
+  "saas": {
+    "name": "SaaS",
+    "slug": "saas",
+    "count": 1
+  },
+  "cloud-computing": {
+    "name": "Cloud Computing",
+    "slug": "cloud-computing",
+    "count": 4
+  },
+  "paas": {
+    "name": "PaaS",
+    "slug": "paas",
+    "count": 1
+  },
+  "iaas": {
+    "name": "IaaS",
+    "slug": "iaas",
+    "count": 1
+  },
+  "deadlock": {
+    "name": "deadlock",
+    "slug": "deadlock",
+    "count": 2
+  },
+  "monitor": {
+    "name": "monitor",
+    "slug": "monitor",
+    "count": 1
+  },
+  "dining-philosophers-problem": {
+    "name": "dining philosophers problem",
+    "slug": "dining-philosophers-problem",
+    "count": 2
+  },
+  "monitors": {
+    "name": "Monitors",
+    "slug": "monitors",
+    "count": 1
+  },
+  "semaphore": {
+    "name": "semaphore",
+    "slug": "semaphore",
+    "count": 4
+  },
+  "readers-writers-problem": {
+    "name": "readers-writers-problem",
+    "slug": "readers-writers-problem",
+    "count": 1
+  },
+  "mutex": {
+    "name": "mutex",
+    "slug": "mutex",
+    "count": 1
+  },
+  "petersons-solution": {
+    "name": "peterson's solution",
+    "slug": "petersons-solution",
+    "count": 1
+  },
+  "critical-section-problem": {
+    "name": "critical section problem",
+    "slug": "critical-section-problem",
+    "count": 1
+  },
+  "process": {
+    "name": "process",
+    "slug": "process",
+    "count": 1
+  },
+  "computers": {
+    "name": "Computers",
+    "slug": "computers",
+    "count": 1
+  },
+  "how": {
+    "name": "#how",
+    "slug": "how",
+    "count": 1
+  },
+  "clion": {
+    "name": "CLion",
+    "slug": "clion",
+    "count": 1
+  },
+  "ides": {
+    "name": "IDEs",
+    "slug": "ides",
+    "count": 1
+  },
+  "ram": {
+    "name": "ram",
+    "slug": "ram",
+    "count": 1
+  },
+  "memory-management": {
+    "name": "memory-management",
+    "slug": "memory-management",
+    "count": 1
+  },
+  "scheduler": {
+    "name": "scheduler",
+    "slug": "scheduler",
+    "count": 1
+  },
+  "system-call": {
+    "name": "System call",
+    "slug": "system-call",
+    "count": 1
+  },
+  "layered": {
+    "name": "layered",
+    "slug": "layered",
+    "count": 1
+  },
+  "networked": {
+    "name": "networked",
+    "slug": "networked",
+    "count": 1
+  },
+  "monolithic": {
+    "name": "monolithic",
+    "slug": "monolithic",
+    "count": 2
+  },
+  "microkernel": {
+    "name": "microkernel",
+    "slug": "microkernel",
+    "count": 2
+  },
+  "rtos": {
+    "name": "RTOS",
+    "slug": "rtos",
+    "count": 1
+  },
+  "distributed": {
+    "name": "distributed",
+    "slug": "distributed",
+    "count": 1
+  },
+  "storage-hierarchy": {
+    "name": "storage hierarchy",
+    "slug": "storage-hierarchy",
+    "count": 1
+  },
+  "registers": {
+    "name": "registers",
+    "slug": "registers",
+    "count": 1
+  },
+  "disk": {
+    "name": "disk",
+    "slug": "disk",
+    "count": 1
+  },
+  "time-sharing": {
+    "name": "time sharing",
+    "slug": "time-sharing",
+    "count": 1
+  },
+  "multiprogramming": {
+    "name": "multiprogramming",
+    "slug": "multiprogramming",
+    "count": 1
+  },
+  "multitasking": {
+    "name": "multitasking",
+    "slug": "multitasking",
+    "count": 1
+  },
+  "multiprocessing": {
+    "name": "multiprocessing",
+    "slug": "multiprocessing",
+    "count": 1
+  },
+  "batch-processing": {
+    "name": "Batch Processing",
+    "slug": "batch-processing",
+    "count": 1
+  },
+  "decompression": {
+    "name": "decompression",
+    "slug": "decompression",
+    "count": 1
+  },
+  "compression": {
+    "name": "compression",
+    "slug": "compression",
+    "count": 1
+  },
+  "zlib": {
+    "name": "zlib",
+    "slug": "zlib",
+    "count": 1
+  },
+  "glib": {
+    "name": "GLib",
+    "slug": "glib",
+    "count": 1
+  },
+  "timestamp": {
+    "name": "timestamp",
+    "slug": "timestamp",
+    "count": 1
+  },
+  "measurement": {
+    "name": "measurement",
+    "slug": "measurement",
+    "count": 1
+  },
+  "time": {
+    "name": "time",
+    "slug": "time",
+    "count": 1
+  },
+  "gprof": {
+    "name": "gprof",
+    "slug": "gprof",
+    "count": 1
+  },
+  "profiling": {
+    "name": "profiling",
+    "slug": "profiling",
+    "count": 1
+  },
+  "branch-prediction": {
+    "name": "branch prediction",
+    "slug": "branch-prediction",
+    "count": 1
+  },
+  "register": {
+    "name": "register",
+    "slug": "register",
+    "count": 1
+  },
+  "namingconvention": {
+    "name": "#namingconvention",
+    "slug": "namingconvention",
+    "count": 1
+  },
+  "camelcase": {
+    "name": "camelcase",
+    "slug": "camelcase",
+    "count": 1
+  },
+  "pascalcase": {
+    "name": "pascalcase",
+    "slug": "pascalcase",
+    "count": 1
+  },
+  "identifiers": {
+    "name": "identifiers",
+    "slug": "identifiers",
+    "count": 1
+  },
+  "naming": {
+    "name": "naming",
+    "slug": "naming",
+    "count": 1
+  },
+  "reserved": {
+    "name": "reserved",
+    "slug": "reserved",
+    "count": 1
+  },
+  "keywords": {
+    "name": "Keywords",
+    "slug": "keywords",
+    "count": 1
+  },
+  "volatile": {
+    "name": "volatile",
+    "slug": "volatile",
+    "count": 1
+  },
+  "rapidfire": {
+    "name": "rapidfire",
+    "slug": "rapidfire",
+    "count": 3
+  },
+  "output-based": {
+    "name": "output based",
+    "slug": "output-based",
+    "count": 3
+  },
+  "void-pointer": {
+    "name": "void pointer",
+    "slug": "void-pointer",
+    "count": 1
+  },
+  "bss": {
+    "name": "bss",
+    "slug": "bss",
+    "count": 1
+  },
+  "code-section": {
+    "name": "code-section",
+    "slug": "code-section",
+    "count": 1
+  },
+  "memory-layout": {
+    "name": "memory layout",
+    "slug": "memory-layout",
+    "count": 1
+  },
+  "stack": {
+    "name": "stack",
+    "slug": "stack",
+    "count": 4
+  },
+  "casting": {
+    "name": "casting",
+    "slug": "casting",
+    "count": 1
+  },
+  "literal": {
+    "name": "literal",
+    "slug": "literal",
+    "count": 1
+  },
+  "long-double": {
+    "name": "long double",
+    "slug": "long-double",
+    "count": 1
+  },
+  "float": {
+    "name": "float",
+    "slug": "float",
+    "count": 2
+  },
+  "double": {
+    "name": "Double",
+    "slug": "double",
+    "count": 1
+  },
+  "ieee-754": {
+    "name": "IEEE 754 ",
+    "slug": "ieee-754",
+    "count": 1
+  },
+  "floating-point-values": {
+    "name": "floating point values",
+    "slug": "floating-point-values",
+    "count": 1
+  },
+  "comparison": {
+    "name": "comparison",
+    "slug": "comparison",
+    "count": 1
+  },
+  "signed-integer": {
+    "name": "signed integer",
+    "slug": "signed-integer",
+    "count": 1
+  },
+  "unsigned-inreger": {
+    "name": "unsigned inreger",
+    "slug": "unsigned-inreger",
+    "count": 1
+  },
+  "zero-extension": {
+    "name": "zero extension",
+    "slug": "zero-extension",
+    "count": 1
+  },
+  "sign-extension": {
+    "name": "sign extension",
+    "slug": "sign-extension",
+    "count": 1
+  },
+  "assignment": {
+    "name": "assignment",
+    "slug": "assignment",
+    "count": 2
+  },
+  "static-variable": {
+    "name": "static variable",
+    "slug": "static-variable",
+    "count": 2
+  },
+  "global-variables": {
+    "name": "global variables",
+    "slug": "global-variables",
+    "count": 3
+  },
+  "scope": {
+    "name": "Scope",
+    "slug": "scope",
+    "count": 1
+  },
+  "global-scope": {
+    "name": "global scope",
+    "slug": "global-scope",
+    "count": 1
+  },
+  "local-scope": {
+    "name": "local scope",
+    "slug": "local-scope",
+    "count": 1
+  },
+  "extern": {
+    "name": "extern",
+    "slug": "extern",
+    "count": 1
+  },
+  "data-section": {
+    "name": "data section",
+    "slug": "data-section",
+    "count": 1
+  },
+  "dynamic-arrays": {
+    "name": "dynamic arrays",
+    "slug": "dynamic-arrays",
+    "count": 1
+  },
+  "example": {
+    "name": "example",
+    "slug": "example",
+    "count": 3
+  },
+  "malloc": {
+    "name": "malloc",
+    "slug": "malloc",
+    "count": 5
+  },
+  "realloc": {
+    "name": "#realloc",
+    "slug": "realloc",
+    "count": 1
+  },
+  "free": {
+    "name": "free",
+    "slug": "free",
+    "count": 3
+  },
+  "encryption": {
+    "name": "encryption",
+    "slug": "encryption",
+    "count": 1
+  },
+  "decryption": {
+    "name": "decryption",
+    "slug": "decryption",
+    "count": 1
+  },
+  "file-handling": {
+    "name": "File handling",
+    "slug": "file-handling",
+    "count": 4
+  },
+  "command-line-arguments": {
+    "name": "command-line-arguments",
+    "slug": "command-line-arguments",
+    "count": 1
+  },
+  "memory-allocator": {
+    "name": "memory allocator",
+    "slug": "memory-allocator",
+    "count": 1
+  },
+  "delimiter": {
+    "name": "delimiter",
+    "slug": "delimiter",
+    "count": 1
+  },
+  "string": {
+    "name": "string",
+    "slug": "string",
+    "count": 4
+  },
+  "strtok": {
+    "name": "strtok",
+    "slug": "strtok",
+    "count": 1
+  },
+  "splitting": {
+    "name": "splitting",
+    "slug": "splitting",
+    "count": 1
+  },
+  "bounds-checking": {
+    "name": "bounds checking",
+    "slug": "bounds-checking",
+    "count": 1
+  },
+  "secure-coding-practices": {
+    "name": "Secure Coding Practices",
+    "slug": "secure-coding-practices",
+    "count": 1
+  },
+  "input-validation": {
+    "name": "Input Validation",
+    "slug": "input-validation",
+    "count": 1
+  },
+  "buffer-overfow": {
+    "name": "Buffer Overfow",
+    "slug": "buffer-overfow",
+    "count": 1
+  },
+  "security": {
+    "name": "Security",
+    "slug": "security",
+    "count": 1
+  },
+  "exercise": {
+    "name": "Exercise",
+    "slug": "exercise",
+    "count": 7
+  },
+  "memory-leak": {
+    "name": "Memory Leak",
+    "slug": "memory-leak",
+    "count": 1
+  },
+  "immutable": {
+    "name": "immutable",
+    "slug": "immutable",
+    "count": 1
+  },
+  "mistakes": {
+    "name": "mistakes",
+    "slug": "mistakes",
+    "count": 1
+  },
+  "compile-time": {
+    "name": "compile-time",
+    "slug": "compile-time",
+    "count": 1
+  },
+  "runtime": {
+    "name": "runtime",
+    "slug": "runtime",
+    "count": 1
+  },
+  "factorial": {
+    "name": "Factorial ",
+    "slug": "factorial",
+    "count": 1
+  },
+  "fibonacci": {
+    "name": "fibonacci",
+    "slug": "fibonacci",
+    "count": 1
+  },
+  "maths": {
+    "name": "Maths",
+    "slug": "maths",
+    "count": 1
+  },
+  "c-library": {
+    "name": "c-library",
+    "slug": "c-library",
+    "count": 2
+  },
+  "operator-associativity": {
+    "name": "operator associativity",
+    "slug": "operator-associativity",
+    "count": 1
+  },
+  "operator-precedence": {
+    "name": "operator precedence",
+    "slug": "operator-precedence",
+    "count": 1
+  },
+  "enum": {
+    "name": "enum",
+    "slug": "enum",
+    "count": 1
+  },
+  "switch-case": {
+    "name": "Switch case",
+    "slug": "switch-case",
+    "count": 1
+  },
+  "comma": {
+    "name": "comma",
+    "slug": "comma",
+    "count": 1
+  },
+  "operator": {
+    "name": "operator",
+    "slug": "operator",
+    "count": 2
+  },
+  "precedence-and-associativity": {
+    "name": " Precedence and Associativity",
+    "slug": "precedence-and-associativity",
+    "count": 1
+  },
+  "gentle": {
+    "name": "gentle",
+    "slug": "gentle",
+    "count": 1
+  },
+  "bitwise-operators": {
+    "name": "bitwise operators",
+    "slug": "bitwise-operators",
+    "count": 2
+  },
+  "logical-operators": {
+    "name": "logical operators",
+    "slug": "logical-operators",
+    "count": 1
+  },
+  "true": {
+    "name": "true",
+    "slug": "true",
+    "count": 2
+  },
+  "false": {
+    "name": "false",
+    "slug": "false",
+    "count": 2
+  },
+  "modulus": {
+    "name": "modulus",
+    "slug": "modulus",
+    "count": 1
+  },
+  "operators": {
+    "name": "Operators",
+    "slug": "operators",
+    "count": 2
+  },
+  "division-operator": {
+    "name": "division operator",
+    "slug": "division-operator",
+    "count": 1
+  },
+  "integer-division": {
+    "name": "integer division",
+    "slug": "integer-division",
+    "count": 1
+  },
+  "relational-operators": {
+    "name": "relational operators",
+    "slug": "relational-operators",
+    "count": 1
+  },
+  "arithmentc-operators": {
+    "name": "Arithmentc operators",
+    "slug": "arithmentc-operators",
+    "count": 1
+  },
+  "boolean": {
+    "name": "Boolean",
+    "slug": "boolean",
+    "count": 1
+  },
+  "multidimensional-array": {
+    "name": "Multidimensional Array",
+    "slug": "multidimensional-array",
+    "count": 3
+  },
+  "initialization": {
+    "name": "initialization",
+    "slug": "initialization",
+    "count": 1
+  },
+  "constant": {
+    "name": "constant",
+    "slug": "constant",
+    "count": 1
+  },
+  "pragma": {
+    "name": "pragma",
+    "slug": "pragma",
+    "count": 1
+  },
+  "preprocessor": {
+    "name": "preprocessor",
+    "slug": "preprocessor",
+    "count": 6
+  },
+  "error": {
+    "name": "error",
+    "slug": "error",
+    "count": 1
+  },
+  "ifdef": {
+    "name": "ifdef",
+    "slug": "ifdef",
+    "count": 1
+  },
+  "ifndef": {
+    "name": "ifndef",
+    "slug": "ifndef",
+    "count": 1
+  },
+  "conditional-compilation": {
+    "name": "conditional-compilation",
+    "slug": "conditional-compilation",
+    "count": 1
+  },
+  "define": {
+    "name": "define",
+    "slug": "define",
+    "count": 1
+  },
+  "macros": {
+    "name": "macros",
+    "slug": "macros",
+    "count": 1
+  },
+  "constants-in-c": {
+    "name": "Constants in C",
+    "slug": "constants-in-c",
+    "count": 1
+  },
+  "include": {
+    "name": "include",
+    "slug": "include",
+    "count": 1
+  },
+  "main-function": {
+    "name": "main-function",
+    "slug": "main-function",
+    "count": 2
+  },
+  "argv": {
+    "name": "argv",
+    "slug": "argv",
+    "count": 2
+  },
+  "argc": {
+    "name": "argc",
+    "slug": "argc",
+    "count": 2
+  },
+  "envp": {
+    "name": "envp ",
+    "slug": "envp",
+    "count": 1
+  },
+  "structure": {
+    "name": "structure",
+    "slug": "structure",
+    "count": 1
+  },
+  "cat": {
+    "name": "Cat",
+    "slug": "cat",
+    "count": 1
+  },
+  "files": {
+    "name": "files",
+    "slug": "files",
+    "count": 1
+  },
+  "string-with-spaces": {
+    "name": "string with spaces",
+    "slug": "string-with-spaces",
+    "count": 1
+  },
+  "scanf": {
+    "name": "scanf()",
+    "slug": "scanf",
+    "count": 1
+  },
+  "stdin": {
+    "name": "stdin",
+    "slug": "stdin",
+    "count": 1
+  },
+  "file-descriptor": {
+    "name": "file-descriptor",
+    "slug": "file-descriptor",
+    "count": 1
+  },
+  "stderr": {
+    "name": "stderr",
+    "slug": "stderr",
+    "count": 1
+  },
+  "stdout": {
+    "name": "stdout",
+    "slug": "stdout",
+    "count": 1
+  },
+  "sizeof": {
+    "name": "sizeof",
+    "slug": "sizeof",
+    "count": 1
+  },
+  "printf": {
+    "name": "printf",
+    "slug": "printf",
+    "count": 1
+  },
+  "char": {
+    "name": "char",
+    "slug": "char",
+    "count": 1
+  },
+  "dynamic-allocation": {
+    "name": "dynamic-allocation",
+    "slug": "dynamic-allocation",
+    "count": 1
+  },
+  "pointer-arithmetic": {
+    "name": "pointer arithmetic",
+    "slug": "pointer-arithmetic",
+    "count": 3
+  },
+  "string-functions": {
+    "name": "string functions",
+    "slug": "string-functions",
+    "count": 1
+  },
+  "parameters": {
+    "name": "Parameters",
+    "slug": "parameters",
+    "count": 1
+  },
+  "union": {
+    "name": "Union",
+    "slug": "union",
+    "count": 1
+  },
+  "nested-struct": {
+    "name": "nested struct",
+    "slug": "nested-struct",
+    "count": 1
+  },
+  "loops": {
+    "name": "Loops",
+    "slug": "loops",
+    "count": 1
+  },
+  "for-loop": {
+    "name": "for loop",
+    "slug": "for-loop",
+    "count": 1
+  },
+  "while-loop": {
+    "name": "while loop",
+    "slug": "while-loop",
+    "count": 1
+  },
+  "c-types": {
+    "name": "c types",
+    "slug": "c-types",
+    "count": 1
+  },
+  "integers": {
+    "name": "integers",
+    "slug": "integers",
+    "count": 1
+  },
+  "type-promotion": {
+    "name": "type promotion",
+    "slug": "type-promotion",
+    "count": 1
+  },
+  "function-pointers": {
+    "name": "function pointers",
+    "slug": "function-pointers",
+    "count": 1
+  },
+  "library": {
+    "name": "library",
+    "slug": "library",
+    "count": 2
+  },
+  "ubuntu": {
+    "name": "Ubuntu",
+    "slug": "ubuntu",
+    "count": 2
+  },
+  "apt": {
+    "name": "apt",
+    "slug": "apt",
+    "count": 2
+  },
+  "linker": {
+    "name": "linker",
+    "slug": "linker",
+    "count": 1
+  },
+  "libc": {
+    "name": "libc",
+    "slug": "libc",
+    "count": 1
+  },
+  "editor": {
+    "name": "editor",
+    "slug": "editor",
+    "count": 1
+  },
+  "text-editors": {
+    "name": "Text Editors",
+    "slug": "text-editors",
+    "count": 1
+  },
+  "gdb": {
+    "name": "gdb",
+    "slug": "gdb",
+    "count": 1
+  },
+  "debugging": {
+    "name": "debugging",
+    "slug": "debugging",
+    "count": 1
+  },
+  "makefile": {
+    "name": "Makefile",
+    "slug": "makefile",
+    "count": 1
+  },
+  "compilation": {
+    "name": "compilation",
+    "slug": "compilation",
+    "count": 2
+  },
+  "automation": {
+    "name": "automation",
+    "slug": "automation",
+    "count": 1
+  },
+  "multifile-source": {
+    "name": "multifile source",
+    "slug": "multifile-source",
+    "count": 1
+  },
+  "objdump": {
+    "name": "objdump",
+    "slug": "objdump",
+    "count": 1
+  },
+  "static-compilation": {
+    "name": "static compilation",
+    "slug": "static-compilation",
+    "count": 1
+  },
+  "nm": {
+    "name": "Nm",
+    "slug": "nm",
+    "count": 1
+  },
+  "file-system": {
+    "name": "file system",
+    "slug": "file-system",
+    "count": 1
+  },
+  "wsl2": {
+    "name": "wsl2",
+    "slug": "wsl2",
+    "count": 2
+  },
+  "vs-code": {
+    "name": "VS Code",
+    "slug": "vs-code",
+    "count": 1
+  },
+  "vscode-extensions": {
+    "name": "vscode extensions",
+    "slug": "vscode-extensions",
+    "count": 1
+  },
+  "wsl-2": {
+    "name": "WSL 2",
+    "slug": "wsl-2",
+    "count": 1
+  },
+  "wsl-ubuntu": {
+    "name": "wsl ubuntu",
+    "slug": "wsl-ubuntu",
+    "count": 1
+  },
+  "development": {
+    "name": "development",
+    "slug": "development",
+    "count": 1
+  },
+  "development-tools": {
+    "name": "Development Tools",
+    "slug": "development-tools",
+    "count": 1
+  },
+  "cygwin": {
+    "name": "Cygwin",
+    "slug": "cygwin",
+    "count": 1
+  }
+}

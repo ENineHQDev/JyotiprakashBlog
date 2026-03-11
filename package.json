@@ -1,0 +1,20 @@
+{
+  "name": "jyotiprakash-blog",
+  "version": "1.0.0",
+  "description": "Static blog migrated from Hashnode",
+  "scripts": {
+    "migrate": "node scripts/migrate.js",
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev.js",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "marked": "^15.0.0",
+    "marked-highlight": "^2.2.0",
+    "highlight.js": "^11.11.0",
+    "katex": "^0.16.0",
+    "gray-matter": "^4.0.3",
+    "cheerio": "^1.0.0",
+    "gh-pages": "^6.3.0"
+  }
+}
